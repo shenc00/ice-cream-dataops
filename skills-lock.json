@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "cognite": {
+      "source": "docs.cognite.com",
+      "sourceType": "well-known",
+      "computedHash": "41adfea5321ec55d6b9236c693db67d419cbbe146132b52d57663c50112f7a86"
+    }
+  }
+}
